@@ -1,0 +1,17 @@
+/* Component specific styles - global styles are in styles.css */
+
+.form-group input {
+  transition: all 0.3s ease;
+}
+
+.form-group input:hover {
+  border-color: #667eea;
+}
+
+button {
+  margin-top: 10px;
+}
+
+.inline-form button {
+  margin-top: 26px;
+}
